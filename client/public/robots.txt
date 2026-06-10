@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /affiliate
+Disallow: /api
+
+# Sitemaps
+Sitemap: https://ofertaclick.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 1
+
+# Specific bots
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+Disallow: /affiliate
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+Disallow: /affiliate
